@@ -1,2 +1,2 @@
 
-loadstring(game:HttpGet("", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/khoah8579-stack/Piano/refs/heads/main/Khoa", true))()
